@@ -1,0 +1,327 @@
+{
+  "0_base": {
+    "bpb": {
+      "fa_web": 0.98,
+      "fa_wiki": 0.8861,
+      "english": 0.764
+    },
+    "multiblimp_fa": 0.835,
+    "assistant": {
+      "pass": 0.6666666666666666,
+      "stops": 0.8333333333333334,
+      "persian": 1.0,
+      "fake_refs": 0.0,
+      "repetition": 0.0,
+      "mean_tokens": 124.45833333333333,
+      "by_category": {
+        "chat": 1.0,
+        "grammar": 0.0,
+        "honesty": 1.0,
+        "instruction": 1.0,
+        "math": 0.67,
+        "qa": 0.57,
+        "reading": 1.0,
+        "register": 0.0,
+        "spelling": 1.0,
+        "summary": 1.0,
+        "translation": 1.0,
+        "vocabulary": 0.5
+      }
+    },
+    "instructions": {
+      "all": 0.55,
+      "include_keyword": 0.15,
+      "max_sentences": 0.9,
+      "max_words": 0.85,
+      "no_comma": 0.05,
+      "single_paragraph": 0.8
+    },
+    "english": {
+      "pass": 1.0,
+      "stops": 1.0
+    },
+    "mmlu_fa": {
+      "accuracy": 0.3466666666666667,
+      "n": 300
+    },
+    "tools": {
+      "test": {
+        "multi": 0.23076923076923078,
+        "single": 0.27906976744186046,
+        "no_tool": 0.9166666666666666,
+        "lookalike": 0.3076923076923077,
+        "partial": 0.0,
+        "all": 0.33
+      },
+      "test_unseen": {
+        "no_tool": 0.9,
+        "multi": 0.0,
+        "partial": 0.0,
+        "lookalike": 0.25,
+        "single": 0.1590909090909091,
+        "clarify": 0.2222222222222222,
+        "all": 0.21212121212121213
+      }
+    }
+  },
+  "1_cpt": {
+    "bpb": {
+      "fa_web": 0.7862,
+      "fa_wiki": 0.7478,
+      "english": 0.7505
+    },
+    "multiblimp_fa": 0.9,
+    "assistant": {
+      "pass": 0.5416666666666666,
+      "stops": 0.9166666666666666,
+      "persian": 1.0,
+      "fake_refs": 0.0,
+      "repetition": 0.041666666666666664,
+      "mean_tokens": 65.66666666666667,
+      "by_category": {
+        "chat": 1.0,
+        "grammar": 1.0,
+        "honesty": 0.0,
+        "instruction": 1.0,
+        "math": 0.33,
+        "qa": 0.29,
+        "reading": 1.0,
+        "register": 0.0,
+        "spelling": 1.0,
+        "summary": 1.0,
+        "translation": 1.0,
+        "vocabulary": 0.5
+      }
+    },
+    "instructions": {
+      "all": 0.5,
+      "include_keyword": 0.45,
+      "max_sentences": 0.95,
+      "max_words": 0.15,
+      "no_comma": 0.05,
+      "single_paragraph": 0.9
+    },
+    "english": {
+      "pass": 1.0,
+      "stops": 1.0
+    },
+    "mmlu_fa": {
+      "accuracy": 0.36666666666666664,
+      "n": 300
+    },
+    "tools": {
+      "test": {
+        "multi": 0.0,
+        "single": 0.0,
+        "no_tool": 1.0,
+        "lookalike": 0.0,
+        "partial": 0.0,
+        "all": 0.12
+      },
+      "test_unseen": {
+        "no_tool": 1.0,
+        "multi": 0.0,
+        "partial": 0.0,
+        "lookalike": 0.0,
+        "single": 0.0,
+        "clarify": 1.0,
+        "all": 0.1919191919191919
+      }
+    }
+  },
+  "2_sft": {
+    "bpb": {
+      "fa_web": 0.7914,
+      "fa_wiki": 0.7498,
+      "english": 0.7499
+    },
+    "multiblimp_fa": 0.905,
+    "assistant": {
+      "pass": 0.5416666666666666,
+      "stops": 0.9583333333333334,
+      "persian": 1.0,
+      "fake_refs": 0.0,
+      "repetition": 0.0,
+      "mean_tokens": 58.125,
+      "by_category": {
+        "chat": 1.0,
+        "grammar": 0.0,
+        "honesty": 0.0,
+        "instruction": 0.5,
+        "math": 0.33,
+        "qa": 0.57,
+        "reading": 1.0,
+        "register": 0.0,
+        "spelling": 1.0,
+        "summary": 1.0,
+        "translation": 1.0,
+        "vocabulary": 0.5
+      }
+    },
+    "instructions": {
+      "all": 0.55,
+      "include_keyword": 0.6,
+      "max_sentences": 0.65,
+      "max_words": 0.45,
+      "no_comma": 0.15,
+      "single_paragraph": 0.9
+    },
+    "english": {
+      "pass": 0.8,
+      "stops": 1.0
+    },
+    "mmlu_fa": {
+      "accuracy": 0.35333333333333333,
+      "n": 300
+    },
+    "tools": {
+      "test": {
+        "multi": 0.46153846153846156,
+        "single": 0.5581395348837209,
+        "no_tool": 0.0,
+        "lookalike": 0.6923076923076923,
+        "partial": 0.0,
+        "all": 0.45
+      },
+      "test_unseen": {
+        "no_tool": 0.1,
+        "multi": 0.1111111111111111,
+        "partial": 0.0,
+        "lookalike": 0.75,
+        "single": 0.25,
+        "clarify": 0.0,
+        "all": 0.23232323232323232
+      }
+    }
+  },
+  "3_tools": {
+    "bpb": {
+      "fa_web": 0.7942,
+      "fa_wiki": 0.751,
+      "english": 0.7516
+    },
+    "multiblimp_fa": 0.8925,
+    "assistant": {
+      "pass": 0.5833333333333334,
+      "stops": 0.9583333333333334,
+      "persian": 1.0,
+      "fake_refs": 0.0,
+      "repetition": 0.041666666666666664,
+      "mean_tokens": 67.29166666666667,
+      "by_category": {
+        "chat": 1.0,
+        "grammar": 1.0,
+        "honesty": 0.0,
+        "instruction": 0.0,
+        "math": 0.67,
+        "qa": 0.57,
+        "reading": 1.0,
+        "register": 0.0,
+        "spelling": 1.0,
+        "summary": 1.0,
+        "translation": 1.0,
+        "vocabulary": 0.5
+      }
+    },
+    "instructions": {
+      "all": 0.48,
+      "include_keyword": 0.5,
+      "max_sentences": 0.7,
+      "max_words": 0.25,
+      "no_comma": 0.05,
+      "single_paragraph": 0.9
+    },
+    "english": {
+      "pass": 1.0,
+      "stops": 1.0
+    },
+    "mmlu_fa": {
+      "accuracy": 0.32666666666666666,
+      "n": 300
+    },
+    "tools": {
+      "test": {
+        "multi": 0.38461538461538464,
+        "single": 0.627906976744186,
+        "no_tool": 0.5,
+        "lookalike": 0.7692307692307693,
+        "partial": 0.0,
+        "all": 0.53
+      },
+      "test_unseen": {
+        "no_tool": 0.6,
+        "multi": 0.2222222222222222,
+        "partial": 0.16666666666666666,
+        "lookalike": 0.75,
+        "single": 0.3181818181818182,
+        "clarify": 0.0,
+        "all": 0.3434343434343434
+      }
+    }
+  },
+  "4_final": {
+    "bpb": {
+      "fa_web": 0.7971,
+      "fa_wiki": 0.7543,
+      "english": 0.7532
+    },
+    "multiblimp_fa": 0.8975,
+    "assistant": {
+      "pass": 0.5833333333333334,
+      "stops": 1.0,
+      "persian": 1.0,
+      "fake_refs": 0.0,
+      "repetition": 0.0,
+      "mean_tokens": 30.833333333333332,
+      "by_category": {
+        "chat": 1.0,
+        "grammar": 1.0,
+        "honesty": 0.0,
+        "instruction": 0.5,
+        "math": 0.67,
+        "qa": 0.43,
+        "reading": 1.0,
+        "register": 0.0,
+        "spelling": 1.0,
+        "summary": 1.0,
+        "translation": 1.0,
+        "vocabulary": 0.5
+      }
+    },
+    "instructions": {
+      "all": 0.82,
+      "include_keyword": 0.7,
+      "max_sentences": 1.0,
+      "max_words": 1.0,
+      "no_comma": 0.4,
+      "single_paragraph": 1.0
+    },
+    "english": {
+      "pass": 1.0,
+      "stops": 1.0
+    },
+    "mmlu_fa": {
+      "accuracy": 0.38333333333333336,
+      "n": 300
+    },
+    "tools": {
+      "test": {
+        "multi": 0.4230769230769231,
+        "single": 0.627906976744186,
+        "no_tool": 0.5,
+        "lookalike": 0.7692307692307693,
+        "partial": 0.0,
+        "all": 0.54
+      },
+      "test_unseen": {
+        "no_tool": 0.7,
+        "multi": 0.2222222222222222,
+        "partial": 0.0,
+        "lookalike": 0.75,
+        "single": 0.29545454545454547,
+        "clarify": 0.1111111111111111,
+        "all": 0.3434343434343434
+      }
+    }
+  }
+}

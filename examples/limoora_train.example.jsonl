@@ -1,0 +1,1 @@
+{"id": "ex-1", "language": "fa", "category": "single", "context": {"datetime": "2026-12-03T12:00:00", "timezone": "Asia/Tehran", "locale": "fa-IR"}, "request": "یک کباب کوبیده زیر ۲۰۰ هزار تومان پیدا کن", "calls": "[{\"name\": \"example_search_menu\", \"arguments\": {\"query\": \"کباب کوبیده\", \"max_price\": 200000}}]"}

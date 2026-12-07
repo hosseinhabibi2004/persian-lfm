@@ -1,0 +1,29 @@
+# secrets and credentials (never commit)
+.env
+.env.*
+.aws/
+*.pem
+*.key
+.huggingface/
+# python / notebooks
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# training artifacts: publish these to the Hugging Face Hub, not to Git
+*.safetensors
+*.bin
+*.pt
+*.gguf
+_phase_a/
+_phase_b/
+_sft/
+_grpo/
+_grpo_if/
+LFM3-1.7B-*/
+PersianLFMTokenizer/
+wandb/
+runs/
+data/cache/
+assets/
+
+# staged Hugging Face upload (large)

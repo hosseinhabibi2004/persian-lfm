@@ -1,0 +1,1 @@
+{"request": "یک کباب کوبیده زیر ۲۰۰ هزار تومان پیدا کن", "calls": [{"name": "example_search_menu", "arguments": {"query": "کباب کوبیده", "max_price": 200000}}]}

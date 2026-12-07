@@ -1,0 +1,17 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "example_search_menu",
+      "description": "EXAMPLE ONLY. Search the restaurant menu by dish name or category.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {"type": "string", "description": "Dish name or category, in the user's language."},
+          "max_price": {"type": "number", "description": "Maximum price in Toman."}
+        },
+        "required": ["query"]
+      }
+    }
+  }
+]

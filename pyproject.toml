@@ -1,0 +1,28 @@
+[project]
+name = "persian-lfm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "accelerate==1.15.0",
+    "datasets==5.1.0",
+    "hazm>=0.12.1",
+    "huggingface-hub==2.3.0",
+    "ipykernel>=7.4.0",
+    "ipywidgets>=8.1.9",
+    "notebook>=7.6.5",
+    "pandas>=3.1.2",
+    "peft==0.21.2",
+    "safetensors==0.8.0",
+    "tabulate>=0.10.0",
+    "tokenizers==0.23.3",
+    "torch==2.14.1",
+    "torchao==0.18.0",
+    "torchvision==0.29.1",
+    "transformers==5.20.2",
+    "trl==1.16.0",
+]
+
+[tool.uv]
+package = false
